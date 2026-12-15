@@ -51,7 +51,7 @@ def daftar_firmware(
     path_biner: Path,
     fw_version: str,
     fw_version_code: int,
-    chunk_size_byte: int = 2048,
+    chunk_size_byte: int = 512,
     catatan: str = "",
     path_csv: Path = DEFAULT_REGISTRI_CSV,
 ) -> dict[str, Any]:
@@ -122,7 +122,7 @@ def bangun_manifes_dan_potongan(
     fw_version: str,
     fw_version_code: int,
     biner: bytes,
-    chunk_size_byte: int = 2048,
+    chunk_size_byte: int = 512,
     min_fw_version_code: int = 1,
     allow_downgrade: bool = False,
     timeout_unduh_s: int = 300,
