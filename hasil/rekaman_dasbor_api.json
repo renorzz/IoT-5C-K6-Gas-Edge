@@ -42,7 +42,7 @@
       "chunk_diterima": 3,
       "chunk_total": 3,
       "ts_terima": "2026-12-12T03:00:35Z",
-      "lama_detik": 226819,
+      "lama_detik": 306658,
       "mandek": false
     },
     {
@@ -52,7 +52,7 @@
       "chunk_diterima": 1,
       "chunk_total": 3,
       "ts_terima": "2026-12-12T03:12:00Z",
-      "lama_detik": 226134,
+      "lama_detik": 305973,
       "mandek": true
     }
   ],
